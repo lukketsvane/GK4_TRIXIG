@@ -13,7 +13,7 @@ Eitt ark bølgjepapp, utan lim og plast. Eska er 771 cm³. Kravet i briefen er h
 | `eske_a3.pdf` | Utbrettet i 1:1 på A3. Side 1: trykk med kutt- og falslinjer. Side 2: berre trykket. Side 3: berre kutt (raudt) og fals (blått) |
 | `eske_kutt.dxf` | Kuttfil i mm. Laga heiter `KUTT`, `RILL` (fals) og `MERKE` (ikkje skjer) |
 | `eske_kutt.svg` | Same kuttfil som SVG |
-| `plansje_emballasje_a3.pdf` | Plansja |
+| `plansje_emballasje_a3.pdf` | Plansjen |
 
 Filene er sette frå trykksida, med nullpunkt i nedre venstre hjørne av A3-arket. Ligg arket med trykket ned på kuttaren, må du spegle fila.
 

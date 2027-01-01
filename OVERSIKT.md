@@ -7,7 +7,7 @@ Repoet er skrella ned til det som trengst for å fullføre. Alt anna er sletta, 
 ## Neste steg
 
 1. **Lever suppleringa:** [`docs/supplering_tre_konsept/plansje_tre_konsept_a3.pdf`](docs/supplering_tre_konsept/plansje_tre_konsept_a3.pdf).
-   - Legg inn namnet ditt først. Det står ikkje på plansja fordi repoet er offentleg.
+   - Legg inn namnet ditt først. Det står ikkje på plansjen fordi repoet er offentleg.
    - Endre `plansje_tre_konsept.html` i same mappe, og lagre som PDF frå Chrome (A3 liggande, ingen marg, bakgrunnsgrafikk på).
 2. **Bygg Trixig+** etter [`cad/trixig_pluss/`](cad/trixig_pluss/). Modellen er ferdig i R1-forma. Rettleiinga der seier kva du skal måle, skrive ut, kjøpe og setje saman.
 3. **Lag eska** etter [`emballasje/`](emballasje/). Kuttfila er i 1:1 og går på eitt A3-ark. Lag éi prøveeske først.
@@ -39,21 +39,21 @@ docs/
   oppgaveskildring_og_designbrief.pdf   oppgåva og briefen frå lærarane
   kravspec_trixig.md                    kravspesifikasjonen din
   prototypedokumentasjon.md             den eldre rettleiinga. Bygg etter cad/trixig_pluss/ i staden
-  supplering_tre_konsept/               plansja for suppleringa (PDF, PNG og HTML-kjelde)
+  supplering_tre_konsept/               plansjen for suppleringa (PDF, PNG og HTML-kjelde)
 konsept/                                kandidatkonsepta (A–C, 01–13, T1–T4, GA–GC, W1–W4, R1)
 cad/
   trixig_pluss/                         den ferdige modellen: printfiler, STEP og byggjerettleiing
   original_trixig/                      målte delar av originalen: STL, komponentar, skyvelære-foto
   fusion/                               skript for motor og kretskort, notat, og R1-pakka i redesign_01/
 emballasje/                             eska: trykk, kuttfil, bilete og plansje
-assets/reference/ikea/                  IKEA-logo: ikea.svg til preging, webp-versjon til plansja
+assets/reference/ikea/                  IKEA-logo: ikea.svg til preging, webp-versjon til plansjen
 ```
 
 ## Viktig å vite
 
 1. **Måla i skyvelære-fotoa avvik frå modellane.** Til dømes er motorhuset Ø30,83 mot Ø32,0 i modellen, og kretskortet er 25,31 mot 26,31 mm breitt. Sjå tabellen i [`cad/original_trixig/README.md`](cad/original_trixig/README.md), og mål den fysiske delen før du modellerer tette passingar.
 2. **To små delar har tolka namn.** Linsa under nasen og detaljen i toppanelet er namngjevne ut frå kvar dei sit.
-3. **Summane i vurderingsmatrisa på plansja er retta** til 127 / 110 / 84. Notatet frå 8. mai hadde 120 / 104 / 76.
+3. **Summane i vurderingsmatrisa på plansjen er retta** til 127 / 110 / 84. Notatet frå 8. mai hadde 120 / 104 / 76.
 
 ## Andre stader
 
