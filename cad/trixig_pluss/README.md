@@ -95,7 +95,7 @@ Skalhalvdelen med IKEA-logoen ligg på bordet med innsida opp.
 | | Trixig+ | Krav eller original |
 |---|---|---|
 | Storleik, liggjande | 208 × 77 × 45 mm | Original 197 × 89 × 46 mm |
-| Minste eske | 940 cm³ | Høgst 993 cm³ |
+| [Eske](../../emballasje/) | 771 cm³ | Høgst 993 cm³ |
 | Vekt | om lag 400 g | Under 400 g |
 | Dreiemoment | skalet er rekna for 5 Nm | Minst 5 Nm |
 | Byte av batteri | berre saman med kortet | Brukaren skal kunne byte det |

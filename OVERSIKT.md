@@ -10,6 +10,7 @@ Repoet er skrella ned til det som trengst for å fullføre. Alt anna er sletta, 
    - Legg inn namnet ditt først. Det står ikkje på plansja fordi repoet er offentleg.
    - Endre `plansje_tre_konsept.html` i same mappe, og lagre som PDF frå Chrome (A3 liggande, ingen marg, bakgrunnsgrafikk på).
 2. **Bygg Trixig+** etter [`cad/trixig_pluss/`](cad/trixig_pluss/). Modellen er ferdig i R1-forma. Rettleiinga der seier kva du skal måle, skrive ut, kjøpe og setje saman.
+3. **Lag eska** etter [`emballasje/`](emballasje/). Kuttfila er i 1:1 og går på eitt A3-ark. Lag éi prøveeske først.
 
 ## Krav som styrer forma
 
@@ -19,7 +20,7 @@ Frå designbriefen ([`docs/oppgaveskildring_og_designbrief.pdf`](docs/oppgaveski
 - Bitshaldaren skal passe bits på 6,35 mm (¼″).
 - Lading med USB-C (5 V, minst 1 A).
 - Produktet skal ha IKEA-logoen og fargane i TRIXIG-serien: matt svart og lyseblå aksent.
-- Emballasjen kan ikkje vere større enn 993 cm³, og helst mindre.
+- Emballasjen kan ikkje vere større enn 993 cm³, og helst mindre. Han skal ha same kartongkvalitet og same skrift som IKEA brukar, og ladar og bits skal ikkje liggje i han.
 
 Frå kravspesifikasjonen din ([`docs/kravspec_trixig.md`](docs/kravspec_trixig.md)):
 
@@ -44,6 +45,7 @@ cad/
   trixig_pluss/                         den ferdige modellen: printfiler, STEP og byggjerettleiing
   original_trixig/                      målte delar av originalen: STL, komponentar, skyvelære-foto
   fusion/                               skript for motor og kretskort, notat, og R1-pakka i redesign_01/
+emballasje/                             eska: trykk, kuttfil, bilete og plansje
 assets/reference/ikea/                  IKEA-logo: ikea.svg til preging, webp-versjon til plansja
 ```
 
