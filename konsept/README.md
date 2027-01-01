@@ -1,6 +1,6 @@
 # Konsept
 
-Her ligg kandidatane til det ferdige produktet. Vel éitt, og modeller det rundt originaldelane i [`../cad/original_trixig/`](../cad/original_trixig/).
+Her ligg kandidatane til det ferdige produktet. Trixig+ (A) i forma til R1 er modellert ferdig i [`../cad/trixig_pluss/`](../cad/trixig_pluss/).
 
 | Kode | Fil | Kva |
 |---|---|---|
@@ -17,4 +17,4 @@ Her ligg kandidatane til det ferdige produktet. Vel éitt, og modeller det rundt
 | W1–W4 | `W1_kapsel.png` … `W4_krok.png` | 3D-konsepta på nettsida, rendra frå `public/assets/01.glb`–`04.glb` i repoet `trixig.iverfinne.no` |
 | R1 | `R1_side.png`, `R1_front.png`, `R1_bak.png` | Redesign 01 frå juni. Han er lengst komen i CAD: skal, delingslinje og skruer ligg i [`../cad/fusion/redesign_01/`](../cad/fusion/redesign_01/) |
 
-Når du har valt, kan dei andre slettast. Dei ligg uansett att i git-historikken.
+Dei andre kan slettast. Dei ligg uansett att i git-historikken.
