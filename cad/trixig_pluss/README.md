@@ -20,6 +20,7 @@ Nytt skal til IKEA TRIXIG 3,6 V. Heile innmaten frå originalen vert flytta over
 | `3_skal_merkeside.3mf` | Svart ABS, om lag 4 timar, 69 g |
 | `4_skal_skrueside.3mf` | Svart ABS, om lag 4 timar, 66 g |
 | `trixig_pluss.step` | Heile modellen til Fusion. Han viser varianten med laus celle i haldar |
+| `rendring/` | CAD-rendringar frå fleire vinklar, laga i Blender med KI-assistent |
 
 Tid og gram er overslag med støtte medrekna.
 
